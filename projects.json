@@ -1,0 +1,74 @@
+{
+  "finished": [
+    {
+      "title": "Bot de Discord",
+      "description": "Bot personalizado con comandos, herramientas de comunidad y sistemas de gestión para Discord.",
+      "tags": [
+        "Node.js",
+        "Discord.js",
+        "Discord API"
+      ],
+      "status": "Terminado",
+      "link": ""
+    },
+    {
+      "title": "Exaltry Hosting",
+      "description": "Proyecto de hosting de Minecraft con planes y servicios para comunidades y servidores.",
+      "tags": [
+        "Hosting",
+        "Minecraft",
+        "Pterodactyl"
+      ],
+      "status": "Terminado",
+      "link": "https://es.exaltry.net/"
+    }
+  ],
+  "progress": [
+    {
+      "title": "Proyecto web personal",
+      "description": "Un espacio en evolución para experimentar con interfaces, animaciones y nuevas ideas web.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "status": "En desarrollo",
+      "link": ""
+    },
+    {
+      "title": "Herramientas para Minecraft",
+      "description": "Desarrollo y pruebas de soluciones para mejorar la experiencia y administración de servidores.",
+      "tags": [
+        "Java",
+        "Paper",
+        "Spigot"
+      ],
+      "status": "En desarrollo",
+      "link": ""
+    }
+  ],
+  "planned": [
+    {
+      "title": "Colección de plugins",
+      "description": "Una colección de plugins propios para aportar funciones útiles a servidores pequeños.",
+      "tags": [
+        "Java",
+        "Bukkit",
+        "Paper"
+      ],
+      "status": "Planeado",
+      "link": ""
+    },
+    {
+      "title": "Panel de herramientas para comunidades",
+      "description": "Una idea para reunir utilidades de gestión y automatización para comunidades de Minecraft y Discord.",
+      "tags": [
+        "Node.js",
+        "Discord",
+        "Web"
+      ],
+      "status": "Planeado",
+      "link": ""
+    }
+  ]
+}

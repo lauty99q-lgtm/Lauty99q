@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <meta name="description" content="Portafolio de Lauty99q: developer, Minecraft builder y creador de proyectos web, bots de Discord y servidores Minecraft.">
+  <title>Lauty99q — Developer & Minecraft Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Cargando portafolio">
+    <div class="loader-inner">
+      <div class="loader-mark">L<span>99</span></div>
+      <p class="loader-name">LAUTY99Q</p>
+      <p class="loader-status" data-i18n="loading">Cargando recursos...</p>
+      <div class="load-track"><span id="loadBar"></span></div>
+      <small>Preparando mundo...</small>
+    </div>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Lauty99q inicio"><span class="brand-icon">L</span><span>LAUTY<span class="purple">99Q</span><small>DEVELOPER PORTFOLIO</small></span></a>
+    <nav id="nav">
+      <a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a>
+      <a href="#habilidades" data-i18n="navSkills">Habilidades</a>
+      <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+      <a href="#servicios" data-i18n="navServices">Servicios</a>
+      <a href="#contacto" data-i18n="navContact">Contacto</a>
+    </nav>
+    <div class="top-actions"><button id="langToggle" class="lang-btn" aria-label="Cambiar idioma">EN</button><button id="menuToggle" class="menu-btn" aria-label="Abrir menú">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span data-i18n="available">CREANDO · APRENDIENDO · CONSTRUYENDO</span></div>
+        <p class="hero-kicker" data-i18n="hello">HOLA, SOY</p>
+        <h1>Lauty<span class="gradient-text">99q</span><span class="cursor">_</span></h1>
+        <h2 data-i18n="role">Developer & Minecraft Builder</h2>
+        <p class="hero-desc" data-i18n="heroDesc">Transformo ideas en proyectos digitales: desde webs y bots de Discord hasta experiencias para servidores de Minecraft.</p>
+        <div class="hero-quote"><span>“</span><p data-i18n="quote">Plata y miedo nunca tuve, me enfrento a todo con la cabeza en alto.</p></div>
+        <div class="hero-buttons"><a class="btn primary" href="#proyectos" data-i18n="seeProjects">Explorar proyectos <span>↗</span></a><a class="btn secondary" href="#contacto" data-i18n="talk">Hablemos</a></div>
+        <div class="hero-meta"><span><i></i> HTML · CSS · JS · JAVA</span><span data-i18n="level">NIVEL GENERAL: INTERMEDIO</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="logo-frame"><img src="assets/lauty99q-logo.jpg" alt="Logo de Lauty99q"></div>
+        <div class="float-chip chip-top"><b>✦</b> BUILD / CREATE</div>
+        <div class="float-chip chip-bottom"><span class="chip-dot"></span> MINECRAFT BUILDER</div>
+        <div class="hero-glow"></div>
+      </div>
+      <a class="scroll-cue" href="#sobre-mi"><span></span><small data-i18n="scroll">DESLIZA PARA EXPLORAR</small></a>
+    </section>
+
+    <section class="section about" id="sobre-mi">
+      <div class="section-heading"><p class="eyebrow">01 / <span data-i18n="aboutLabel">PRESENTACIÓN</span></p><h2 data-i18n="aboutTitle">Código, creatividad <em>y evolución.</em></h2></div>
+      <div class="about-grid">
+        <article class="about-card glass"><div class="card-symbol">⌘</div><h3 data-i18n="whoTitle">¿Quién soy?</h3><p data-i18n="whoText">Soy Lauty99q, desarrollador en crecimiento y Minecraft Builder. Me gusta crear herramientas, experimentar con código y convertir ideas en proyectos que otras personas puedan disfrutar.</p><div class="card-foot">LEARN / BUILD / REPEAT</div></article>
+        <article class="about-card story-card"><div class="story-line"></div><p class="eyebrow" data-i18n="pathLabel">MI TRAYECTORIA</p><h3 data-i18n="pathTitle">No se trata de saberlo todo. Se trata de no dejar de aprender.</h3><p data-i18n="pathText">Mi meta es formar parte de equipos de desarrollo en servidores pequeños. Quiero aportar mis conocimientos, colaborar con otras personas, resolver problemas reales y crecer con cada proyecto. Cada desafío suma experiencia; cada error deja una lección.</p><div class="goal-tag"><span>◎</span><span data-i18n="goal">OBJETIVO: CRECER EN EQUIPO</span></div></article>
+      </div>
+      <div class="fun-note"><span>☻</span><p data-i18n="funAbout">Dato importante: si algo no funciona, primero reviso el código… después culpo al creeper.</p></div>
+    </section>
+
+    <section class="section skills" id="habilidades">
+      <div class="section-heading"><p class="eyebrow">02 / <span data-i18n="skillsLabel">TECNOLOGÍAS</span></p><h2 data-i18n="skillsTitle">Herramientas de <em>mi inventario.</em></h2><p class="section-intro" data-i18n="skillsIntro">Tecnologías y herramientas con las que trabajo y sigo practicando.</p></div>
+      <div class="skill-groups">
+        <article class="skill-panel"><div class="skill-head"><span>01</span><h3 data-i18n="webDev">Desarrollo web</h3><b>⌁</b></div><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Node.js</span></div></article>
+        <article class="skill-panel"><div class="skill-head"><span>02</span><h3 data-i18n="languages">Lenguajes</h3><b>‹/›</b></div><div class="tags"><span>Java</span><span>Python</span><span>C#</span><span>C++</span><span>Rust</span></div></article>
+        <article class="skill-panel"><div class="skill-head"><span>03</span><h3 data-i18n="minecraftDev">Minecraft</h3><b>▦</b></div><div class="tags"><span>Spigot</span><span>Pumpkin</span><span>Purpur</span><span>Paper</span><span>Fabric</span><span>BungeeCord</span><span>Skript</span><span>Bukkit</span></div></article>
+        <article class="skill-panel"><div class="skill-head"><span>04</span><h3 data-i18n="discordDev">Discord</h3><b>◉</b></div><div class="tags"><span>Discord.js</span><span>Discord API</span><span>Webhooks</span><span>Tickets</span><span>Embeds</span><span>Slash Commands</span></div></article>
+        <article class="skill-panel"><div class="skill-head"><span>05</span><h3 data-i18n="platforms">Plataformas</h3><b>⌘</b></div><div class="tags"><span>GitHub</span><span>GitHub Pages</span><span>Pterodactyl</span><span>Cloudflare</span></div></article>
+      </div>
+      <div class="skill-level"><span class="level-icon">✦</span><div><b data-i18n="generalLevel">Nivel general: Intermedio</b><p data-i18n="levelText">Con ganas de seguir ampliando mi inventario de conocimientos.</p></div><span class="xp">XP +∞</span></div>
+    </section>
+
+    <section class="section projects" id="proyectos">
+      <div class="section-heading"><p class="eyebrow">03 / <span data-i18n="workLabel">TRABAJOS</span></p><h2 data-i18n="projectsTitle">Del concepto al <em>proyecto.</em></h2><p class="section-intro" data-i18n="projectsIntro">Un vistazo a lo que ya construí, lo que estoy desarrollando y lo que viene.</p></div>
+      <div class="project-tabs" role="tablist"><button class="project-tab active" data-category="finished" data-i18n="finished">Terminados <span>02</span></button><button class="project-tab" data-category="progress" data-i18n="inProgress">En desarrollo <span>02</span></button><button class="project-tab" data-category="planned" data-i18n="planned">Planeados <span>02</span></button></div>
+      <div class="project-grid" id="projectGrid"><div class="project-loading">Cargando proyectos...</div></div>
+      <p class="edit-hint"><span>✎</span> <span data-i18n="editHint">Los proyectos se pueden actualizar fácilmente desde el archivo</span> <code>projects.json</code>.</p>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="section-heading"><p class="eyebrow">04 / <span data-i18n="servicesLabel">LO QUE PUEDO HACER</span></p><h2 data-i18n="servicesTitle">Ideas que podemos <em>poner en marcha.</em></h2></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">⌘</div><h3 data-i18n="pluginService">Plugins Minecraft</h3><p data-i18n="pluginDesc">Funciones y sistemas para personalizar tu servidor.</p><span class="price">Desde <b>$5 USD</b></span><a href="#precios" data-i18n="seePrices">Ver precios ↗</a></article>
+        <article class="service-card"><div class="service-icon">◈</div><h3 data-i18n="webService">Páginas web</h3><p data-i18n="webDesc">Páginas modernas, adaptables y con identidad propia.</p><span class="price">Desde <b>$10 USD</b></span><a href="#precios" data-i18n="seePrices">Ver precios ↗</a></article>
+        <article class="service-card"><div class="service-icon">⌁</div><h3 data-i18n="botService">Bots de Discord</h3><p data-i18n="botDesc">Automatizaciones, tickets y herramientas para comunidades.</p><span class="price">Desde <b>$5 USD</b></span><a href="#precios" data-i18n="seePrices">Ver precios ↗</a></article>
+        <article class="service-card"><div class="service-icon">▦</div><h3 data-i18n="serverService">Servidores Minecraft</h3><p data-i18n="serverDesc">Configuración, creación de modalidades y puesta a punto.</p><span class="price">Desde <b>$20 USD</b></span><a href="#precios" data-i18n="seePrices">Ver precios ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section pricing" id="precios">
+      <div class="section-heading"><p class="eyebrow">05 / <span data-i18n="pricingLabel">TARIFAS</span></p><h2 data-i18n="pricingTitle">Precios claros. <em>Ideas grandes.</em></h2><p class="section-intro" data-i18n="pricingIntro">Valores iniciales accesibles. Los trabajos personalizados se cotizan según su complejidad.</p></div>
+      <div class="price-table">
+        <div class="price-row"><div><b data-i18n="standardPlugin">Plugin estándar</b><small data-i18n="standardDesc">Función concreta y sencilla</small></div><strong>$5 <small>USD</small></strong></div>
+        <div class="price-row"><div><b data-i18n="advancedPlugin">Plugin avanzado</b><small data-i18n="advancedDesc">Más funciones y configuración</small></div><strong>$8 <small>USD</small></strong></div>
+        <div class="price-row"><div><b data-i18n="customPlugin">Plugin personalizado</b><small data-i18n="customDesc">Requisitos acordados previamente</small></div><strong>$10 <small>USD</small></strong></div>
+        <div class="price-row"><div><b data-i18n="website">Página web</b><small data-i18n="websiteDesc">Precio inicial por proyecto</small></div><strong>$10 <small>USD</small></strong></div>
+        <div class="price-row"><div><b data-i18n="discordBot">Bot de Discord</b><small data-i18n="botPriceDesc">Funciones según lo solicitado</small></div><strong>$5 <small>USD</small></strong></div>
+        <div class="price-row"><div><b data-i18n="fullMode">Modalidad Minecraft completa</b><small data-i18n="fullModeDesc">Según alcance y complejidad</small></div><strong>$20–40 <small>USD</small></strong></div>
+      </div>
+      <p class="price-disclaimer" data-i18n="priceDisclaimer">Los precios son orientativos y pueden variar si el proyecto requiere funciones, revisiones o integraciones adicionales. Se confirma el presupuesto antes de comenzar.</p>
+      <div class="proposal-box"><div><p class="eyebrow" data-i18n="customQuote">¿TIENES OTRA IDEA?</p><h3 data-i18n="proposalTitle">Cuéntame tu proyecto.</h3><p data-i18n="proposalText">Explícame qué necesitas y podemos revisar una propuesta acorde a tu idea.</p></div><a class="btn primary" href="#contacto" data-i18n="requestQuote">Solicitar propuesta ↗</a></div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact-card"><div class="contact-orb"></div><p class="eyebrow">06 / CONTACTO</p><h2 data-i18n="contactTitle">¿Construimos algo <em>genial?</em></h2><p data-i18n="contactText">Si tienes una idea, un servidor que necesita ayuda o quieres hablar de desarrollo, puedes encontrarme en mis redes.</p>
+        <div class="contact-links">
+          <a href="https://discord.com/app" target="_blank" rel="noopener"><span class="contact-symbol">◉</span><span><b>Discord</b><small>Lauty99q · <span data-i18n="discordNote">búscame por mi usuario</span></small></span><span class="out">↗</span></a>
+          <a href="https://www.youtube.com/@lauty99q" target="_blank" rel="noopener"><span class="contact-symbol">▶</span><span><b>YouTube</b><small>@lauty99q</small></span><span class="out">↗</span></a>
+          <a href="mailto:lauty99q@gmail.com"><span class="contact-symbol">✉</span><span><b>Email</b><small>lauty99q@gmail.com</small></span><span class="out">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#inicio">LAUTY<span>99Q</span></a><p data-i18n="footerText">Hecho con código, paciencia y algún que otro reinicio.</p><a href="#inicio" class="back-top">↑</a><small>© <span id="year"></span> LAUTY99Q · <span data-i18n="rights">TODOS LOS DERECHOS RESERVADOS</span></small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
